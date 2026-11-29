@@ -1,17 +1,54 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <style>
+
+        .link{
+            color: rgb(0,113,133);
+            font-weight: bold;
+        }
+        .nike-text{
+            font-weight: bold;
+        }
+        .stock {
+            color: rgb(0, 118, 0);
+        }
+
+        #addtocart {
+            background-color: rgb(255, 216, 20);
+            color: black;
+            cursor: pointer;
+            border-radius: 15px;
+            border: none;
+            height: 25px;
+            width: 100px;
+            margin-right: 10px;
+        }
+
+        .buynow {
+            background-color: rgb(255, 164, 28);
+            color: black;
+            cursor: pointer;
+            border-radius: 15px;
+            border: none;
+            height: 25px;
+            width: 100px;
+        }
+    </style>
 </head>
+
 <body>
-    <a href="https://www.amazon.in/?&tag=googhydrabk1-21&ref=pd_sl_7hz2t19t5c_e&adgrpid=155259815513&hvpone=&hvptwo=&hvadid=831286012769&hvpos=&hvnetw=g&hvrand=12475515568899911452&hvqmt=e&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9181539&hvtargid=kwd-10573980&hvcampaign=20577402623&hydadcr=14453_2486916&mcid=4c22dcdee2bf3a71b0b832c5c4ba9c17&hvocijid=12475515568899911452--&hvexpln=nav&gad_source=1"
-    target="_blank">Back to Amazon</a>
-    <p>Nike Black Running Shoes</p>
-    <p>$39 - in stock</p>
+    <a class="link" href="https://www.amazon.in/?&tag=googhydrabk1-21&ref=pd_sl_7hz2t19t5c_e&adgrpid=155259815513&hvpone=&hvptwo=&hvadid=831286012769&hvpos=&hvnetw=g&hvrand=12475515568899911452&hvqmt=e&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9181539&hvtargid=kwd-10573980&hvcampaign=20577402623&hydadcr=14453_2486916&mcid=4c22dcdee2bf3a71b0b832c5c4ba9c17&hvocijid=12475515568899911452--&hvexpln=nav&gad_source=1"
+        target="_blank">Back to Amazon</a>
+    <p class="nike-text">Nike Black Running Shoes</p>
+    <p class="stock">$39 - in stock.</p>
     <p>Free Delivery Tomorrow</p>
-    <button>Add to Cart</button>
-    <button>Buy Now</button>
+    <button id="addtocart">Add to Cart</button>
+    <button class="buynow">Buy Now</button>
 </body>
+
 </html>

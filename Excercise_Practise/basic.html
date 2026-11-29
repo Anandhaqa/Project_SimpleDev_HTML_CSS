@@ -6,14 +6,21 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <style>
+        .link {
+            color: rgb(0, 113, 133);
+            font-weight: bold;
+            transition: color 0.15px;
+        }
 
-        .link{
-            color: rgb(0,113,133);
+        .link:hover {
+            color: green;
+
+        }
+
+        .nike-text {
             font-weight: bold;
         }
-        .nike-text{
-            font-weight: bold;
-        }
+
         .stock {
             color: rgb(0, 118, 0);
         }
@@ -27,7 +34,15 @@
             height: 25px;
             width: 100px;
             margin-right: 10px;
+            transition: box-shadow 0.15s;
         }
+
+        #addtocart:hover {
+            background-color: rgb(201, 172, 26);
+            box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.15);
+
+        }
+
 
         .buynow {
             background-color: rgb(255, 164, 28);
@@ -37,12 +52,23 @@
             border: none;
             height: 25px;
             width: 100px;
+            transition: box-shadow 0.15s;
+        }
+
+        .buynow:hover {
+            background-color: rgb(32, 220, 104);
+            box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.15);
+        }
+
+        .buynow:active {
+            background-color: rgb(220, 135, 8);
         }
     </style>
 </head>
 
 <body>
-    <a class="link" href="https://www.amazon.in/?&tag=googhydrabk1-21&ref=pd_sl_7hz2t19t5c_e&adgrpid=155259815513&hvpone=&hvptwo=&hvadid=831286012769&hvpos=&hvnetw=g&hvrand=12475515568899911452&hvqmt=e&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9181539&hvtargid=kwd-10573980&hvcampaign=20577402623&hydadcr=14453_2486916&mcid=4c22dcdee2bf3a71b0b832c5c4ba9c17&hvocijid=12475515568899911452--&hvexpln=nav&gad_source=1"
+    <a class="link"
+        href="https://www.amazon.in/?&tag=googhydrabk1-21&ref=pd_sl_7hz2t19t5c_e&adgrpid=155259815513&hvpone=&hvptwo=&hvadid=831286012769&hvpos=&hvnetw=g&hvrand=12475515568899911452&hvqmt=e&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9181539&hvtargid=kwd-10573980&hvcampaign=20577402623&hydadcr=14453_2486916&mcid=4c22dcdee2bf3a71b0b832c5c4ba9c17&hvocijid=12475515568899911452--&hvexpln=nav&gad_source=1"
         target="_blank">Back to Amazon</a>
     <p class="nike-text">Nike Black Running Shoes</p>
     <p class="stock">$39 - in stock.</p>
